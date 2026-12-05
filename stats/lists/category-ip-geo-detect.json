@@ -1,0 +1,60 @@
+{
+  "name": "CATEGORY-IP-GEO-DETECT",
+  "source": {
+    "domain": 1545,
+    "full": 120,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 2,
+    "affiliations": 0,
+    "attributes": 53
+  },
+  "resolved": {
+    "rules": 1703,
+    "domain": 1583,
+    "full": 120,
+    "keyword": 0,
+    "regexp": 0
+  },
+  "filters": {
+    "attrs": {
+      "cn": 54,
+      "!cn": 1
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 1703,
+      "bytes": 44494,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "balanced": {
+      "rules": 1703,
+      "bytes": 44494,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 1703,
+      "bytes": 44494,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

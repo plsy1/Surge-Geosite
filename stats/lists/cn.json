@@ -1,0 +1,130 @@
+{
+  "name": "CN",
+  "source": {
+    "domain": 4465,
+    "full": 562,
+    "keyword": 0,
+    "regexp": 8,
+    "include": 0,
+    "affiliations": 0,
+    "attributes": 0
+  },
+  "resolved": {
+    "rules": 5022,
+    "domain": 4465,
+    "full": 549,
+    "keyword": 0,
+    "regexp": 8
+  },
+  "filters": {
+    "attrs": {}
+  },
+  "modes": {
+    "strict": {
+      "rules": 5014,
+      "bytes": 135376,
+      "regex": {
+        "total": 8,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 8
+      },
+      "unsupported": [
+        {
+          "pattern": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+          "source": {
+            "list": "CN",
+            "line": 5028
+          },
+          "reason": "Pattern is not losslessly representable in Surge domain rules.",
+          "mode": "strict"
+        },
+        {
+          "pattern": ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
+          "source": {
+            "list": "CN",
+            "line": 5029
+          },
+          "reason": "Pattern is not losslessly representable in Surge domain rules.",
+          "mode": "strict"
+        },
+        {
+          "pattern": "^.+-mihayo\\.akamaized\\.net$",
+          "source": {
+            "list": "CN",
+            "line": 5031
+          },
+          "reason": "Pattern is not losslessly representable in Surge domain rules.",
+          "mode": "strict"
+        },
+        {
+          "pattern": "^(.+\\.)*zh\\.okaapps\\.com$",
+          "source": {
+            "list": "CN",
+            "line": 5030
+          },
+          "reason": "Pattern is not losslessly representable in Surge domain rules.",
+          "mode": "strict"
+        },
+        {
+          "pattern": "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
+          "source": {
+            "list": "CN",
+            "line": 5032
+          },
+          "reason": "Pattern is not losslessly representable in Surge domain rules.",
+          "mode": "strict"
+        },
+        {
+          "pattern": "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
+          "source": {
+            "list": "CN",
+            "line": 5033
+          },
+          "reason": "Pattern is not losslessly representable in Surge domain rules.",
+          "mode": "strict"
+        },
+        {
+          "pattern": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+          "source": {
+            "list": "CN",
+            "line": 5034
+          },
+          "reason": "Pattern is not losslessly representable in Surge domain rules.",
+          "mode": "strict"
+        },
+        {
+          "pattern": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$",
+          "source": {
+            "list": "CN",
+            "line": 5035
+          },
+          "reason": "Pattern is not losslessly representable in Surge domain rules.",
+          "mode": "strict"
+        }
+      ]
+    },
+    "balanced": {
+      "rules": 5022,
+      "bytes": 135699,
+      "regex": {
+        "total": 8,
+        "lossless": 0,
+        "widened": 8,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 5022,
+      "bytes": 135699,
+      "regex": {
+        "total": 8,
+        "lossless": 0,
+        "widened": 8,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

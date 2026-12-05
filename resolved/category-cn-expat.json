@@ -1,0 +1,5037 @@
+[
+  {
+    "type": "domain",
+    "value": "ae-ad-1.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ae-ad-1.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 99
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ae-rus.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ae-rus.net:@!cn",
+    "source": {
+      "list": "ALIBABA",
+      "line": 147
+    }
+  },
+  {
+    "type": "domain",
+    "value": "aedns.ru",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:aedns.ru:@!cn",
+    "source": {
+      "list": "ALIBABA",
+      "line": 148
+    }
+  },
+  {
+    "type": "domain",
+    "value": "aeplatform.ru",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:aeplatform.ru:@!cn",
+    "source": {
+      "list": "ALIBABA",
+      "line": 149
+    }
+  },
+  {
+    "type": "domain",
+    "value": "aestatic.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:aestatic.net:@!cn",
+    "source": {
+      "list": "ALIBABA",
+      "line": 150
+    }
+  },
+  {
+    "type": "domain",
+    "value": "af-east-201.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:af-east-201.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 100
+    }
+  },
+  {
+    "type": "domain",
+    "value": "af-north-1.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:af-north-1.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 101
+    }
+  },
+  {
+    "type": "domain",
+    "value": "af-south-1.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:af-south-1.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 102
+    }
+  },
+  {
+    "type": "domain",
+    "value": "af-west-202.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:af-west-202.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 103
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.ae",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.ae:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.at",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.at:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.ca",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.ca:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.ch",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.ch:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.co.id",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.co.id:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.co.in",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.co.in:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.co.th",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.co.th:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.co.uk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.co.uk:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 9
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.com.au",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.com.au:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 11
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.com.br",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.com.br:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 12
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.com.my",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.com.my:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 14
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.com.ph",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.com.ph:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 15
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.com.tw",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.com.tw:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 16
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.de",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.de:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 17
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.dk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.dk:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 18
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.es",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.es:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 19
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.fr",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.fr:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 20
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.gr",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.gr:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 21
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.hk:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 22
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.hu",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.hu:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 23
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.it",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.it:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 24
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.jp",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.jp:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 25
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.kr",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.kr:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 26
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.nz",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.nz:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 27
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.se",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.se:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 28
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.sg",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.sg:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 29
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.us",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.us:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 30
+    }
+  },
+  {
+    "type": "domain",
+    "value": "airchina.vn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:airchina.vn:@!cn",
+    "source": {
+      "list": "AIRCHINA",
+      "line": 31
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ak-p.tripcdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ak-p.tripcdn.com:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 34
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ak-s-cw.tripcdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ak-s-cw.tripcdn.com:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 35
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ak-s.tripcdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ak-s.tripcdn.com:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 36
+    }
+  },
+  {
+    "type": "domain",
+    "value": "akatest.tripcdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:akatest.tripcdn.com:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 37
+    }
+  },
+  {
+    "type": "domain",
+    "value": "aki-game.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:aki-game.net:@!cn",
+    "source": {
+      "list": "KUROGAMES",
+      "line": 12
+    }
+  },
+  {
+    "type": "domain",
+    "value": "aki-game2.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:aki-game2.net:@!cn",
+    "source": {
+      "list": "KUROGAMES",
+      "line": 14
+    }
+  },
+  {
+    "type": "domain",
+    "value": "alibabacloud.co.in",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:alibabacloud.co.in:@!cn",
+    "source": {
+      "list": "ALIBABACLOUD",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "alibabacloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:alibabacloud.com:@!cn",
+    "source": {
+      "list": "ALIBABACLOUD",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "alibabacloud.com.au",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:alibabacloud.com.au:@!cn",
+    "source": {
+      "list": "ALIBABACLOUD",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "alibabacloud.com.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:alibabacloud.com.hk:@!cn",
+    "source": {
+      "list": "ALIBABACLOUD",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "alibabacloud.com.my",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:alibabacloud.com.my:@!cn",
+    "source": {
+      "list": "ALIBABACLOUD",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "alibabacloud.com.sg",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:alibabacloud.com.sg:@!cn",
+    "source": {
+      "list": "ALIBABACLOUD",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "alibabacloud.com.tw",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:alibabacloud.com.tw:@!cn",
+    "source": {
+      "list": "ALIBABACLOUD",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "alibabacloudsso.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:alibabacloudsso.com:@!cn",
+    "source": {
+      "list": "ALIBABACLOUD",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "alicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:alicloud.com:@!cn",
+    "source": {
+      "list": "ALIBABACLOUD",
+      "line": 9
+    }
+  },
+  {
+    "type": "domain",
+    "value": "aliexpress.ru",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:aliexpress.ru:@!cn",
+    "source": {
+      "list": "ALIBABA",
+      "line": 152
+    }
+  },
+  {
+    "type": "domain",
+    "value": "alihealth.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:alihealth.hk:@!cn",
+    "source": {
+      "list": "ALIBABA",
+      "line": 52
+    }
+  },
+  {
+    "type": "domain",
+    "value": "alipay.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:alipay.hk:@!cn",
+    "source": {
+      "list": "ALIBABA",
+      "line": 159
+    }
+  },
+  {
+    "type": "domain",
+    "value": "alipaymo.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:alipaymo.com:@!cn",
+    "source": {
+      "list": "ALIBABA",
+      "line": 162
+    }
+  },
+  {
+    "type": "domain",
+    "value": "analytics.tiktok.com",
+    "attrs": [
+      "!cn",
+      "ads"
+    ],
+    "affiliations": [],
+    "plain": "domain:analytics.tiktok.com:@!cn,@ads",
+    "source": {
+      "list": "TIKTOK",
+      "line": 43
+    }
+  },
+  {
+    "type": "domain",
+    "value": "anker-in.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:anker-in.com:@!cn",
+    "source": {
+      "list": "ANKER",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "anker.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:anker.com:@!cn",
+    "source": {
+      "list": "ANKER",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ankersolix.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ankersolix.com:@!cn",
+    "source": {
+      "list": "ANKER",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-bangkok.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-bangkok.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 279
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-bangkok.tencentcos.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-bangkok.tencentcos.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 325
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-bangkok.tencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-bangkok.tencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 326
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-bangkok.tencentcos.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-bangkok.tencentcos.com.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 327
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-hongkong.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-hongkong.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 274
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-hongkong.tencentcos.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-hongkong.tencentcos.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 300
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-hongkong.tencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-hongkong.tencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 301
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-hongkong.tencentcos.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-hongkong.tencentcos.com.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 302
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-jakarta.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-jakarta.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 277
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-jakarta.tencentcos.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-jakarta.tencentcos.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 315
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-jakarta.tencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-jakarta.tencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 316
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-jakarta.tencentcos.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-jakarta.tencentcos.com.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 317
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-mumbai.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-mumbai.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 276
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-mumbai.tencentcos.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-mumbai.tencentcos.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 310
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-mumbai.tencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-mumbai.tencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 311
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-mumbai.tencentcos.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-mumbai.tencentcos.com.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 312
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-northeast-201.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-northeast-201.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 104
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-seoul.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-seoul.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 278
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-seoul.tencentcos.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-seoul.tencentcos.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 320
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-seoul.tencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-seoul.tencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 321
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-seoul.tencentcos.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-seoul.tencentcos.com.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 322
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-singapore.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-singapore.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 275
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-singapore.tencentcos.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-singapore.tencentcos.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 305
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-singapore.tencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-singapore.tencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 306
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-singapore.tencentcos.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-singapore.tencentcos.com.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 307
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-southeast-1.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-southeast-1.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 45
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-southeast-1.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-southeast-1.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 105
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-southeast-2.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-southeast-2.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 106
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-southeast-201.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-southeast-201.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 107
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-southeast-202.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-southeast-202.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 108
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-southeast-203.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-southeast-203.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 109
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-southeast-3.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-southeast-3.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 110
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-southeast-4.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-southeast-4.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 111
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-southeast-5.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-southeast-5.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 112
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-tokyo.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-tokyo.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 280
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-tokyo.tencentcos.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-tokyo.tencentcos.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 330
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-tokyo.tencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-tokyo.tencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 331
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ap-tokyo.tencentcos.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ap-tokyo.tencentcos.com.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 332
+    }
+  },
+  {
+    "type": "domain",
+    "value": "as-south-0.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:as-south-0.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 113
+    }
+  },
+  {
+    "type": "domain",
+    "value": "as-south-201.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:as-south-201.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 114
+    }
+  },
+  {
+    "type": "domain",
+    "value": "as-south-205.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:as-south-205.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 115
+    }
+  },
+  {
+    "type": "domain",
+    "value": "as-south-207.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:as-south-207.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 116
+    }
+  },
+  {
+    "type": "domain",
+    "value": "aufit-air.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:aufit-air.com:@!cn",
+    "source": {
+      "list": "AUXGROUP",
+      "line": 27
+    }
+  },
+  {
+    "type": "domain",
+    "value": "aux-global.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:aux-global.com:@!cn",
+    "source": {
+      "list": "AUXGROUP",
+      "line": 28
+    }
+  },
+  {
+    "type": "domain",
+    "value": "auxair.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:auxair.com:@!cn",
+    "source": {
+      "list": "AUXGROUP",
+      "line": 29
+    }
+  },
+  {
+    "type": "domain",
+    "value": "auxcac.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:auxcac.cn:@!cn",
+    "source": {
+      "list": "AUXGROUP",
+      "line": 30
+    }
+  },
+  {
+    "type": "domain",
+    "value": "auxsmart.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:auxsmart.com:@!cn",
+    "source": {
+      "list": "AUXGROUP",
+      "line": 31
+    }
+  },
+  {
+    "type": "domain",
+    "value": "aw-d.tripcdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:aw-d.tripcdn.com:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 38
+    }
+  },
+  {
+    "type": "domain",
+    "value": "aw-p.tripcdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:aw-p.tripcdn.com:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 39
+    }
+  },
+  {
+    "type": "domain",
+    "value": "aw-s.tripcdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:aw-s.tripcdn.com:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 40
+    }
+  },
+  {
+    "type": "domain",
+    "value": "bilibili.tv",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:bilibili.tv:@!cn",
+    "source": {
+      "list": "BILIBILI",
+      "line": 31
+    }
+  },
+  {
+    "type": "domain",
+    "value": "biliintl.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:biliintl.com:@!cn",
+    "source": {
+      "list": "BILIBILI",
+      "line": 35
+    }
+  },
+  {
+    "type": "domain",
+    "value": "bochk.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:bochk.com:@!cn",
+    "source": {
+      "list": "BOC",
+      "line": 17
+    }
+  },
+  {
+    "type": "domain",
+    "value": "bytedapm.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:bytedapm.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "byteglb.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:byteglb.com:@!cn",
+    "source": {
+      "list": "BYTEDANCE",
+      "line": 108
+    }
+  },
+  {
+    "type": "domain",
+    "value": "byteoversea.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:byteoversea.com:@!cn",
+    "source": {
+      "list": "BYTEDANCE",
+      "line": 128
+    }
+  },
+  {
+    "type": "domain",
+    "value": "byteoversea.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:byteoversea.net:@!cn",
+    "source": {
+      "list": "BYTEDANCE",
+      "line": 129
+    }
+  },
+  {
+    "type": "domain",
+    "value": "c.mi.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:c.mi.com:@!cn",
+    "source": {
+      "list": "XIAOMI",
+      "line": 61
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ca-east-201.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ca-east-201.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 117
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ca.file.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ca.file.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 383
+    }
+  },
+  {
+    "type": "domain",
+    "value": "capcut.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:capcut.com:@!cn",
+    "source": {
+      "list": "BYTEDANCE",
+      "line": 289
+    }
+  },
+  {
+    "type": "domain",
+    "value": "capcutcdn-us.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:capcutcdn-us.com:@!cn",
+    "source": {
+      "list": "BYTEDANCE",
+      "line": 290
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ccbintl.com.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ccbintl.com.hk:@!cn",
+    "source": {
+      "list": "CCB",
+      "line": 11
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ccbseoul.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ccbseoul.com:@!cn",
+    "source": {
+      "list": "CCB",
+      "line": 14
+    }
+  },
+  {
+    "type": "domain",
+    "value": "chinatelecomglobal.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:chinatelecomglobal.com:@!cn",
+    "source": {
+      "list": "CHINATELECOM",
+      "line": 18
+    }
+  },
+  {
+    "type": "domain",
+    "value": "chinatelecomhk.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:chinatelecomhk.com:@!cn",
+    "source": {
+      "list": "CHINATELECOM",
+      "line": 19
+    }
+  },
+  {
+    "type": "domain",
+    "value": "chinaunicom.com.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:chinaunicom.com.hk:@!cn",
+    "source": {
+      "list": "CHINAUNICOM",
+      "line": 15
+    }
+  },
+  {
+    "type": "domain",
+    "value": "chinaunicomglobal.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:chinaunicomglobal.com:@!cn",
+    "source": {
+      "list": "CHINAUNICOM",
+      "line": 16
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cici.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:cici.com:@!cn",
+    "source": {
+      "list": "DOLA",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ciciai.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ciciai.com:@!cn",
+    "source": {
+      "list": "DOLA",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ciciaicdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ciciaicdn.com:@!cn",
+    "source": {
+      "list": "DOLA",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "citics.com.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:citics.com.hk:@!cn",
+    "source": {
+      "list": "CITIC",
+      "line": 15
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cmbi.com.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:cmbi.com.hk:@!cn",
+    "source": {
+      "list": "CMB",
+      "line": 10
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cmbwinglungbank.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:cmbwinglungbank.com:@!cn",
+    "source": {
+      "list": "CMB",
+      "line": 16
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cn-hongkong.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:cn-hongkong.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 50
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cncbinternational.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:cncbinternational.com:@!cn",
+    "source": {
+      "list": "CITIC",
+      "line": 18
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cosca.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:cosca.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 372
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cosger.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:cosger.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 373
+    }
+  },
+  {
+    "type": "domain",
+    "value": "coshk.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:coshk.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 370
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cossgp.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:cossgp.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 371
+    }
+  },
+  {
+    "type": "domain",
+    "value": "coze.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:coze.com:@!cn",
+    "source": {
+      "list": "BYTEDANCE-AI-!CN",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "csci.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:csci.hk:@!cn",
+    "source": {
+      "list": "CITIC",
+      "line": 20
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ctexcel.ca",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ctexcel.ca:@!cn",
+    "source": {
+      "list": "CTEXCEL",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ctexcel.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ctexcel.com:@!cn",
+    "source": {
+      "list": "CTEXCEL",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ctexcel.com.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ctexcel.com.hk:@!cn",
+    "source": {
+      "list": "CTEXCEL",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ctexcel.fr",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ctexcel.fr:@!cn",
+    "source": {
+      "list": "CTEXCEL",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ctexcel.us",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ctexcel.us:@!cn",
+    "source": {
+      "list": "CTEXCEL",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ctrip.co.id",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ctrip.co.id:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ctrip.co.kr",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ctrip.co.kr:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ctrip.co.th",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ctrip.co.th:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ctrip.com.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ctrip.com.hk:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ctrip.my",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ctrip.my:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 9
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ctrip.sg",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ctrip.sg:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 10
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ctripbuy.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ctripbuy.hk:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 12
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cuguplus.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:cuguplus.com:@!cn",
+    "source": {
+      "list": "CHINAUNICOM",
+      "line": 17
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cuniq.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:cuniq.com:@!cn",
+    "source": {
+      "list": "CHINAUNICOM",
+      "line": 18
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cuniq.sg",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:cuniq.sg:@!cn",
+    "source": {
+      "list": "CHINAUNICOM",
+      "line": 19
+    }
+  },
+  {
+    "type": "domain",
+    "value": "dbankcloud.ru",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:dbankcloud.ru:@!cn",
+    "source": {
+      "list": "HUAWEI",
+      "line": 12
+    }
+  },
+  {
+    "type": "domain",
+    "value": "deepin.io",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:deepin.io:@!cn",
+    "source": {
+      "list": "DEEPIN",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "deepin.org",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:deepin.org:@!cn",
+    "source": {
+      "list": "DEEPIN",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "didi-food.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:didi-food.com:@!cn",
+    "source": {
+      "list": "DIDI",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "didiaustralia.blog",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:didiaustralia.blog:@!cn",
+    "source": {
+      "list": "DIDI",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "didiglobal.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:didiglobal.com:@!cn",
+    "source": {
+      "list": "DIDI",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "didimobility.co.jp",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:didimobility.co.jp:@!cn",
+    "source": {
+      "list": "DIDI",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "dola.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:dola.com:@!cn",
+    "source": {
+      "list": "DOLA",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "dreamcast.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:dreamcast.hk:@!cn",
+    "source": {
+      "list": "BILIBILI",
+      "line": 36
+    }
+  },
+  {
+    "type": "domain",
+    "value": "dt.dbankcloud.ru",
+    "attrs": [
+      "!cn",
+      "ads"
+    ],
+    "affiliations": [],
+    "plain": "domain:dt.dbankcloud.ru:@!cn,@ads",
+    "source": {
+      "list": "HUAWEI",
+      "line": 37
+    }
+  },
+  {
+    "type": "domain",
+    "value": "easebar.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:easebar.com:@!cn",
+    "source": {
+      "list": "NETEASE",
+      "line": 17
+    }
+  },
+  {
+    "type": "domain",
+    "value": "emsec.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:emsec.hk:@!cn",
+    "source": {
+      "list": "EASTMONEY",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "esp32.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:esp32.com:@!cn",
+    "source": {
+      "list": "ESPRESSIF",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "esp8266.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:esp8266.com:@!cn",
+    "source": {
+      "list": "ESPRESSIF",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "espressif.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:espressif.com:@!cn",
+    "source": {
+      "list": "ESPRESSIF",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-central-201.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-central-201.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 118
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-central-202.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-central-202.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 119
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-frankfurt.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-frankfurt.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 285
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-frankfurt.tencentcos.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-frankfurt.tencentcos.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 355
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-frankfurt.tencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-frankfurt.tencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 356
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-frankfurt.tencentcos.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-frankfurt.tencentcos.com.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 357
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-moscow.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-moscow.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 286
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-moscow.tencentcos.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-moscow.tencentcos.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 360
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-moscow.tencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-moscow.tencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 361
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-moscow.tencentcos.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-moscow.tencentcos.com.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 362
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-north-201.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-north-201.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 120
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-west-0.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-west-0.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 121
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-west-1.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-west-1.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 122
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-west-101.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-west-101.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 123
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-west-201.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eu-west-201.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 124
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eufy.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eufy.com:@!cn",
+    "source": {
+      "list": "ANKER",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eufylife.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eufylife.com:@!cn",
+    "source": {
+      "list": "ANKER",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eufymake.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:eufymake.com:@!cn",
+    "source": {
+      "list": "ANKER",
+      "line": 9
+    }
+  },
+  {
+    "type": "domain",
+    "value": "fliggy.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:fliggy.hk:@!cn",
+    "source": {
+      "list": "ALIBABA",
+      "line": 223
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ger.file.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ger.file.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 384
+    }
+  },
+  {
+    "type": "domain",
+    "value": "global.market.xiaomi.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:global.market.xiaomi.com:@!cn",
+    "source": {
+      "list": "XIAOMI",
+      "line": 62
+    }
+  },
+  {
+    "type": "domain",
+    "value": "gryphline.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:gryphline.cn:@!cn",
+    "source": {
+      "list": "HYPERGRYPH",
+      "line": 22
+    }
+  },
+  {
+    "type": "domain",
+    "value": "gryphline.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:gryphline.com:@!cn",
+    "source": {
+      "list": "HYPERGRYPH",
+      "line": 23
+    }
+  },
+  {
+    "type": "domain",
+    "value": "gryphline.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:gryphline.com.cn:@!cn",
+    "source": {
+      "list": "HYPERGRYPH",
+      "line": 24
+    }
+  },
+  {
+    "type": "domain",
+    "value": "gryphline.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:gryphline.net:@!cn",
+    "source": {
+      "list": "HYPERGRYPH",
+      "line": 25
+    }
+  },
+  {
+    "type": "domain",
+    "value": "hg-cdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:hg-cdn.com:@!cn",
+    "source": {
+      "list": "HYPERGRYPH",
+      "line": 26
+    }
+  },
+  {
+    "type": "domain",
+    "value": "hhtravel.com.tw",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:hhtravel.com.tw:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 21
+    }
+  },
+  {
+    "type": "domain",
+    "value": "hk.file.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:hk.file.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 381
+    }
+  },
+  {
+    "type": "domain",
+    "value": "hk.weibo.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:hk.weibo.com:@!cn",
+    "source": {
+      "list": "SINA",
+      "line": 31
+    }
+  },
+  {
+    "type": "domain",
+    "value": "htrace.wetvinfo.com",
+    "attrs": [
+      "!cn",
+      "ads",
+      "telemetry"
+    ],
+    "affiliations": [],
+    "plain": "domain:htrace.wetvinfo.com:@!cn,@ads,@telemetry",
+    "source": {
+      "list": "TENCENT",
+      "line": 140
+    }
+  },
+  {
+    "type": "domain",
+    "value": "huaweicloud-dns.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:huaweicloud-dns.net:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 14
+    }
+  },
+  {
+    "type": "domain",
+    "value": "huaweicloud-dns.org",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:huaweicloud-dns.org:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 15
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ibytedtos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ibytedtos.com:@!cn",
+    "source": {
+      "list": "BYTEDANCE",
+      "line": 162
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ibyteimg.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ibyteimg.com:@!cn",
+    "source": {
+      "list": "BYTEDANCE",
+      "line": 163
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc-at.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc-at.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc-cz.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc-cz.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc-ltd.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc-ltd.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 9
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc-uk.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc-uk.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 10
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc-us.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc-us.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 11
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.ae",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.ae:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 12
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.be",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.be:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 13
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.co.id",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.co.id:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 14
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.co.jp",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.co.jp:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 15
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.co.kr",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.co.kr:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 16
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.co.nl",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.co.nl:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 17
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.com.au",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.com.au:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 18
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.com.es",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.com.es:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 20
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.com.kh",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.com.kh:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 21
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.com.kw",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.com.kw:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 22
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.com.la",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.com.la:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 23
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.com.mm",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.com.mm:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 24
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.com.mo",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.com.mo:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 25
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.com.mx",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.com.mx:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 26
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.com.pe",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.com.pe:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 27
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.com.pk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.com.pk:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 28
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.com.qa",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.com.qa:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 29
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.com.sg",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.com.sg:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 30
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.com.vn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.com.vn:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 31
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.de",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.de:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 32
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.eu",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.eu:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 33
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbc.lu",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbc.lu:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 34
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcalmaty.kz",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcalmaty.kz:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 35
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcasia.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcasia.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 36
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcbr.com.br",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcbr.com.br:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 37
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbci.com.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbci.com.hk:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 40
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcindia.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcindia.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 42
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcit.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcit.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 43
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbclondon.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbclondon.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 44
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcme.ae",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcme.ae:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 46
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcmoscow.ru",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcmoscow.ru:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 47
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcmy.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcmy.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 48
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcnz.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcnz.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 49
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcpanama.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcpanama.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 50
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcparis.fr",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcparis.fr:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 51
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcpl.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcpl.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 52
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcswiss.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcswiss.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 57
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbcthai.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbcthai.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 58
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbkfs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbkfs.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 59
+    }
+  },
+  {
+    "type": "domain",
+    "value": "icbkus.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:icbkus.com:@!cn",
+    "source": {
+      "list": "ICBC",
+      "line": 60
+    }
+  },
+  {
+    "type": "domain",
+    "value": "intltencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:intltencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 63
+    }
+  },
+  {
+    "type": "domain",
+    "value": "iq.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:iq.com:@!cn",
+    "source": {
+      "list": "IQIYI",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "jd.co.th",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:jd.co.th:@!cn",
+    "source": {
+      "list": "JD",
+      "line": 139
+    }
+  },
+  {
+    "type": "domain",
+    "value": "jd.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:jd.hk:@!cn",
+    "source": {
+      "list": "JD",
+      "line": 142
+    }
+  },
+  {
+    "type": "domain",
+    "value": "jd.id",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:jd.id:@!cn",
+    "source": {
+      "list": "JD",
+      "line": 143
+    }
+  },
+  {
+    "type": "domain",
+    "value": "jd.ru",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:jd.ru:@!cn",
+    "source": {
+      "list": "JD",
+      "line": 144
+    }
+  },
+  {
+    "type": "domain",
+    "value": "kurogame-service.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:kurogame-service.com:@!cn",
+    "source": {
+      "list": "KUROGAMES",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "kurogame.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:kurogame.net:@!cn",
+    "source": {
+      "list": "KUROGAMES",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "kurogames.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:kurogames.net:@!cn",
+    "source": {
+      "list": "KUROGAMES",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "la-north-2.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:la-north-2.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 125
+    }
+  },
+  {
+    "type": "domain",
+    "value": "la-north-205.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:la-north-205.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 126
+    }
+  },
+  {
+    "type": "domain",
+    "value": "la-south-2.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:la-south-2.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 127
+    }
+  },
+  {
+    "type": "domain",
+    "value": "levelinfinite.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:levelinfinite.com:@!cn",
+    "source": {
+      "list": "TENCENT-GAMES",
+      "line": 109
+    }
+  },
+  {
+    "type": "domain",
+    "value": "marscode.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:marscode.com:@!cn",
+    "source": {
+      "list": "BYTEDANCE-AI-!CN",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "me-east-1.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:me-east-1.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 128
+    }
+  },
+  {
+    "type": "domain",
+    "value": "me-east-205.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:me-east-205.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 129
+    }
+  },
+  {
+    "type": "domain",
+    "value": "me-east-208.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:me-east-208.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 130
+    }
+  },
+  {
+    "type": "domain",
+    "value": "me-east-209.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:me-east-209.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 131
+    }
+  },
+  {
+    "type": "domain",
+    "value": "muscdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:muscdn.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "musical.ly",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:musical.ly:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "my-kualalumpur-1.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:my-kualalumpur-1.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 132
+    }
+  },
+  {
+    "type": "domain",
+    "value": "my.weibo.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:my.weibo.com:@!cn",
+    "source": {
+      "list": "SINA",
+      "line": 32
+    }
+  },
+  {
+    "type": "domain",
+    "value": "myip.la",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:myip.la:@!cn",
+    "source": {
+      "list": "IPIP",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-ashburn.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-ashburn.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 282
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-ashburn.tencentcos.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-ashburn.tencentcos.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 340
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-ashburn.tencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-ashburn.tencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 341
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-ashburn.tencentcos.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-ashburn.tencentcos.com.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 342
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-east-0.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-east-0.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 133
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-mexico-1.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-mexico-1.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 134
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-siliconvalley.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-siliconvalley.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 281
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-siliconvalley.tencentcos.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-siliconvalley.tencentcos.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 335
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-siliconvalley.tencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-siliconvalley.tencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 336
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-siliconvalley.tencentcos.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-siliconvalley.tencentcos.com.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 337
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-toronto.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-toronto.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 283
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-toronto.tencentcos.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-toronto.tencentcos.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 345
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-toronto.tencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-toronto.tencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 346
+    }
+  },
+  {
+    "type": "domain",
+    "value": "na-toronto.tencentcos.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:na-toronto.tencentcos.com.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 347
+    }
+  },
+  {
+    "type": "domain",
+    "value": "nikke-en.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:nikke-en.com:@!cn",
+    "source": {
+      "list": "TENCENT-GAMES",
+      "line": 110
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-ap-northeast-1.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-ap-northeast-1.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 54
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-ap-northeast-2.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-ap-northeast-2.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 55
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-ap-south-1.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-ap-south-1.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 56
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-ap-southeast-1.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-ap-southeast-1.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 57
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-ap-southeast-2.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-ap-southeast-2.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 58
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-ap-southeast-3.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-ap-southeast-3.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 59
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-ap-southeast-5.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-ap-southeast-5.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 60
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-ap-southeast-6.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-ap-southeast-6.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 61
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-ap-southeast-7.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-ap-southeast-7.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 62
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-cn-hongkong.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-cn-hongkong.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 68
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-eu-central-1.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-eu-central-1.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 77
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-eu-west-1.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-eu-west-1.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 78
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-me-east-1.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-me-east-1.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 79
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-us-east-1.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-us-east-1.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 80
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oss-us-west-1.aliyuncs.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:oss-us-west-1.aliyuncs.com:@!cn",
+    "source": {
+      "list": "ALIYUN",
+      "line": 81
+    }
+  },
+  {
+    "type": "domain",
+    "value": "overseas.weibo.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:overseas.weibo.com:@!cn",
+    "source": {
+      "list": "SINA",
+      "line": 33
+    }
+  },
+  {
+    "type": "domain",
+    "value": "pingan.com.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:pingan.com.hk:@!cn",
+    "source": {
+      "list": "PINGAN",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "rednote.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:rednote.com:@!cn",
+    "source": {
+      "list": "XIAOHONGSHU",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "rednote.com.my",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:rednote.com.my:@!cn",
+    "source": {
+      "list": "XIAOHONGSHU",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "rednotecdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:rednotecdn.com:@!cn",
+    "source": {
+      "list": "XIAOHONGSHU",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ru-moscow-1.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ru-moscow-1.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 135
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ru-northwest-2.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ru-northwest-2.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 136
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ru-northwest-201.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ru-northwest-201.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 137
+    }
+  },
+  {
+    "type": "domain",
+    "value": "rumt-sg.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:rumt-sg.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 405
+    }
+  },
+  {
+    "type": "domain",
+    "value": "rumt-us.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:rumt-us.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 406
+    }
+  },
+  {
+    "type": "domain",
+    "value": "sa-brazil-1.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:sa-brazil-1.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 138
+    }
+  },
+  {
+    "type": "domain",
+    "value": "sa-saopaulo.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:sa-saopaulo.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 284
+    }
+  },
+  {
+    "type": "domain",
+    "value": "sa-saopaulo.tencentcos.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:sa-saopaulo.tencentcos.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 350
+    }
+  },
+  {
+    "type": "domain",
+    "value": "sa-saopaulo.tencentcos.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:sa-saopaulo.tencentcos.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 351
+    }
+  },
+  {
+    "type": "domain",
+    "value": "sa-saopaulo.tencentcos.com.cn",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:sa-saopaulo.tencentcos.com.cn:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 352
+    }
+  },
+  {
+    "type": "domain",
+    "value": "sanxingelectric.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:sanxingelectric.com:@!cn",
+    "source": {
+      "list": "AUXGROUP",
+      "line": 32
+    }
+  },
+  {
+    "type": "domain",
+    "value": "sg.weibo.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:sg.weibo.com:@!cn",
+    "source": {
+      "list": "SINA",
+      "line": 34
+    }
+  },
+  {
+    "type": "domain",
+    "value": "sgp.file.myqcloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:sgp.file.myqcloud.com:@!cn",
+    "source": {
+      "list": "QCLOUD",
+      "line": 382
+    }
+  },
+  {
+    "type": "domain",
+    "value": "shinflow.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:shinflow.com:@!cn",
+    "source": {
+      "list": "AUXGROUP",
+      "line": 33
+    }
+  },
+  {
+    "type": "domain",
+    "value": "skport.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:skport.com:@!cn",
+    "source": {
+      "list": "HYPERGRYPH",
+      "line": 27
+    }
+  },
+  {
+    "type": "domain",
+    "value": "soundcore.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:soundcore.com:@!cn",
+    "source": {
+      "list": "ANKER",
+      "line": 11
+    }
+  },
+  {
+    "type": "domain",
+    "value": "speedtest.hk.chinamobile.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:speedtest.hk.chinamobile.com:@!cn",
+    "source": {
+      "list": "CHINAMOBILE",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "speedtestbb.hk.chinamobile.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:speedtestbb.hk.chinamobile.com:@!cn",
+    "source": {
+      "list": "CHINAMOBILE",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "taptap.io",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:taptap.io:@!cn",
+    "source": {
+      "list": "TAPTAP",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tencent.co.id",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tencent.co.id:@!cn",
+    "source": {
+      "list": "TENCENT",
+      "line": 34
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tencent.com.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tencent.com.hk:@!cn",
+    "source": {
+      "list": "TENCENT",
+      "line": 37
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tencentgames.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tencentgames.com:@!cn",
+    "source": {
+      "list": "TENCENT-GAMES",
+      "line": 108
+    }
+  },
+  {
+    "type": "domain",
+    "value": "th.weibo.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:th.weibo.com:@!cn",
+    "source": {
+      "list": "SINA",
+      "line": 35
+    }
+  },
+  {
+    "type": "domain",
+    "value": "thepoizon.ru",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:thepoizon.ru:@!cn",
+    "source": {
+      "list": "DEWU",
+      "line": 43
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tik-tokapi.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tik-tokapi.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktok-minis.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktok-minis.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktok-row.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktok-row.net:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktok.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktok.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokcdn-eu.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokcdn-eu.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokcdn-us.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokcdn-us.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 9
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokcdn-us.com.edgesuite.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokcdn-us.com.edgesuite.net:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 30
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokcdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokcdn.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 10
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokcdn.com.akamaized.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokcdn.com.akamaized.net:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 31
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokcdn.com.edgesuite.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokcdn.com.edgesuite.net:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 32
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokd.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokd.net:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 11
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokd.org",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokd.org:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 12
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokeu-cdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokeu-cdn.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 13
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokglobalshopv.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokglobalshopv.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 14
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokminis.us",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokminis.us:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 15
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokrow-cdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokrow-cdn.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 16
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokshop.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokshop.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 17
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokstaticb.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokstaticb.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 18
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokv.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokv.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 19
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokv.com.edgekey.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokv.com.edgekey.net:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 33
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokv.com.edgesuite.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokv.com.edgesuite.net:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 34
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokv.eu",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokv.eu:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 20
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokv.us",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokv.us:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 21
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokvapp.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokvapp.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 22
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokw.eu",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokw.eu:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 23
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tiktokw.us",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tiktokw.us:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 24
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tmall.hk",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tmall.hk:@!cn",
+    "source": {
+      "list": "ALIBABA",
+      "line": 208
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tmall.ru",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tmall.ru:@!cn",
+    "source": {
+      "list": "ALIBABA",
+      "line": 209
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tr-west-1.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tr-west-1.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 139
+    }
+  },
+  {
+    "type": "domain",
+    "value": "trae.ai",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:trae.ai:@!cn",
+    "source": {
+      "list": "BYTEDANCE-AI-!CN",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "trip.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:trip.com:@!cn",
+    "source": {
+      "list": "CTRIP",
+      "line": 31
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ttcdn-us.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ttcdn-us.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 25
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ttlivecdn.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ttlivecdn.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 26
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ttoverseaus.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ttoverseaus.net:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 27
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ttwstatic.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:ttwstatic.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 28
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tw.weibo.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:tw.weibo.com:@!cn",
+    "source": {
+      "list": "SINA",
+      "line": 36
+    }
+  },
+  {
+    "type": "domain",
+    "value": "us-east-1.myhuaweicloud.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:us-east-1.myhuaweicloud.com:@!cn",
+    "source": {
+      "list": "HUAWEICLOUD",
+      "line": 140
+    }
+  },
+  {
+    "type": "domain",
+    "value": "us.weibo.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:us.weibo.com:@!cn",
+    "source": {
+      "list": "SINA",
+      "line": 37
+    }
+  },
+  {
+    "type": "domain",
+    "value": "vivoglobal.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:vivoglobal.com:@!cn",
+    "source": {
+      "list": "VIVO",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "webnovel.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:webnovel.com:@!cn",
+    "source": {
+      "list": "WEBNOVEL",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "wetv.vip",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:wetv.vip:@!cn",
+    "source": {
+      "list": "TENCENT",
+      "line": 67
+    }
+  },
+  {
+    "type": "domain",
+    "value": "wetvinfo.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:wetvinfo.com:@!cn",
+    "source": {
+      "list": "TENCENT",
+      "line": 68
+    }
+  },
+  {
+    "type": "domain",
+    "value": "youku.tv",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:youku.tv:@!cn",
+    "source": {
+      "list": "YOUKU",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "youkuplay.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:youkuplay.com:@!cn",
+    "source": {
+      "list": "YOUKU",
+      "line": 10
+    }
+  },
+  {
+    "type": "full",
+    "value": "bytedance.map.fastly.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "full:bytedance.map.fastly.net:@!cn",
+    "source": {
+      "list": "BYTEDANCE",
+      "line": 278
+    }
+  },
+  {
+    "type": "full",
+    "value": "community.oneplus.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "full:community.oneplus.com:@!cn",
+    "source": {
+      "list": "ONEPLUS",
+      "line": 9
+    }
+  },
+  {
+    "type": "full",
+    "value": "p16-tiktok-dm-sticker-sign-sg.ibyteimg.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "full:p16-tiktok-dm-sticker-sign-sg.ibyteimg.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 36
+    }
+  },
+  {
+    "type": "full",
+    "value": "p16-tiktokcdn-com.akamaized.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "full:p16-tiktokcdn-com.akamaized.net:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 35
+    }
+  },
+  {
+    "type": "full",
+    "value": "roovza-launches.appsflyersdk.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "full:roovza-launches.appsflyersdk.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 37
+    }
+  },
+  {
+    "type": "full",
+    "value": "roovza.inapps.appsflyersdk.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "full:roovza.inapps.appsflyersdk.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 38
+    }
+  },
+  {
+    "type": "full",
+    "value": "roovza.launches.appsflyersdk.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "full:roovza.launches.appsflyersdk.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 39
+    }
+  },
+  {
+    "type": "full",
+    "value": "roovza.skadsdk.appsflyersdk.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "full:roovza.skadsdk.appsflyersdk.com:@!cn",
+    "source": {
+      "list": "TIKTOK",
+      "line": 40
+    }
+  },
+  {
+    "type": "full",
+    "value": "upos-hz-mirrorakam.akamaized.net",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "full:upos-hz-mirrorakam.akamaized.net:@!cn",
+    "source": {
+      "list": "BILIBILI-CDN",
+      "line": 16
+    }
+  },
+  {
+    "type": "full",
+    "value": "wetv.qq.com",
+    "attrs": [
+      "!cn"
+    ],
+    "affiliations": [],
+    "plain": "full:wetv.qq.com:@!cn",
+    "source": {
+      "list": "TENCENT",
+      "line": 69
+    }
+  }
+]

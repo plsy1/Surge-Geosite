@@ -1,0 +1,51 @@
+{
+  "lists": 1567,
+  "source": {
+    "domain": 358796,
+    "full": 4499,
+    "keyword": 0,
+    "regexp": 322,
+    "include": 1616,
+    "affiliations": 0,
+    "attributes": 2905
+  },
+  "resolved": {
+    "rules": 402780,
+    "domain": 395853,
+    "full": 6555,
+    "keyword": 0,
+    "regexp": 372
+  },
+  "modes": {
+    "strict": {
+      "rules": 402408,
+      "bytes": 13250335,
+      "regex": {
+        "total": 372,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 372
+      }
+    },
+    "balanced": {
+      "rules": 402779,
+      "bytes": 13262369,
+      "regex": {
+        "total": 372,
+        "lossless": 0,
+        "widened": 371,
+        "unsupported": 1
+      }
+    },
+    "full": {
+      "rules": 402780,
+      "bytes": 13262387,
+      "regex": {
+        "total": 372,
+        "lossless": 0,
+        "widened": 372,
+        "unsupported": 0
+      }
+    }
+  }
+}
