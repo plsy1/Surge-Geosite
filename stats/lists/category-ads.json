@@ -1,0 +1,71 @@
+{
+  "name": "CATEGORY-ADS",
+  "source": {
+    "domain": 105,
+    "full": 1,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 67,
+    "affiliations": 0,
+    "attributes": 66
+  },
+  "resolved": {
+    "rules": 858,
+    "domain": 696,
+    "full": 161,
+    "keyword": 0,
+    "regexp": 1
+  },
+  "filters": {
+    "attrs": {
+      "ads": 745,
+      "telemetry": 198,
+      "!cn": 3
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 857,
+      "bytes": 26251,
+      "regex": {
+        "total": 1,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 1
+      },
+      "unsupported": [
+        {
+          "pattern": "^speed\\.(coe|open)\\.ad\\.[a-z]{2,6}\\.prod\\.hosts\\.ooklaserver\\.net$",
+          "source": {
+            "list": "OOKLA-SPEEDTEST",
+            "line": 26
+          },
+          "reason": "Pattern is not losslessly representable in Surge domain rules.",
+          "mode": "strict"
+        }
+      ]
+    },
+    "balanced": {
+      "rules": 858,
+      "bytes": 26307,
+      "regex": {
+        "total": 1,
+        "lossless": 0,
+        "widened": 1,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 858,
+      "bytes": 26307,
+      "regex": {
+        "total": 1,
+        "lossless": 0,
+        "widened": 1,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

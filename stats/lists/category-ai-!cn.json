@@ -1,0 +1,71 @@
+{
+  "name": "CATEGORY-AI-!CN",
+  "source": {
+    "domain": 61,
+    "full": 0,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 21,
+    "affiliations": 0,
+    "attributes": 0
+  },
+  "resolved": {
+    "rules": 230,
+    "domain": 190,
+    "full": 39,
+    "keyword": 0,
+    "regexp": 1
+  },
+  "filters": {
+    "attrs": {
+      "!cn": 7,
+      "ads": 6,
+      "telemetry": 9
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 229,
+      "bytes": 6979,
+      "regex": {
+        "total": 1,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 1
+      },
+      "unsupported": [
+        {
+          "pattern": "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$",
+          "source": {
+            "list": "OPENAI",
+            "line": 23
+          },
+          "reason": "Pattern is not losslessly representable in Surge domain rules.",
+          "mode": "strict"
+        }
+      ]
+    },
+    "balanced": {
+      "rules": 230,
+      "bytes": 7044,
+      "regex": {
+        "total": 1,
+        "lossless": 0,
+        "widened": 1,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 230,
+      "bytes": 7044,
+      "regex": {
+        "total": 1,
+        "lossless": 0,
+        "widened": 1,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

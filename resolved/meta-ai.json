@@ -1,0 +1,90 @@
+[
+  {
+    "type": "domain",
+    "value": "ai.meta.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:ai.meta.com",
+    "source": {
+      "list": "META-AI",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "aidemos.meta.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:aidemos.meta.com",
+    "source": {
+      "list": "META-AI",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "llama.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:llama.com",
+    "source": {
+      "list": "META-AI",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "meta.ai",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:meta.ai",
+    "source": {
+      "list": "META-AI",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "metaaiusercontent.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:metaaiusercontent.com",
+    "source": {
+      "list": "META-AI",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "metaaivm.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:metaaivm.com",
+    "source": {
+      "list": "META-AI",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "muse.ai",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:muse.ai",
+    "source": {
+      "list": "META-AI",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "vibes.ai",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:vibes.ai",
+    "source": {
+      "list": "META-AI",
+      "line": 8
+    }
+  }
+]

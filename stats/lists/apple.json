@@ -1,0 +1,60 @@
+{
+  "name": "APPLE",
+  "source": {
+    "domain": 692,
+    "full": 165,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 9,
+    "affiliations": 0,
+    "attributes": 209
+  },
+  "resolved": {
+    "rules": 1666,
+    "domain": 1420,
+    "full": 246,
+    "keyword": 0,
+    "regexp": 0
+  },
+  "filters": {
+    "attrs": {
+      "ads": 5,
+      "cn": 302
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 1666,
+      "bytes": 53275,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "balanced": {
+      "rules": 1666,
+      "bytes": 53275,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 1666,
+      "bytes": 53275,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}
