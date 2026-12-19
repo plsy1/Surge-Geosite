@@ -1,0 +1,60 @@
+{
+  "name": "CATEGORY-CRYPTOCURRENCY",
+  "source": {
+    "domain": 97,
+    "full": 0,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 25,
+    "affiliations": 0,
+    "attributes": 0
+  },
+  "resolved": {
+    "rules": 247,
+    "domain": 239,
+    "full": 8,
+    "keyword": 0,
+    "regexp": 0
+  },
+  "filters": {
+    "attrs": {
+      "telemetry": 2,
+      "cn": 1
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 247,
+      "bytes": 6777,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "balanced": {
+      "rules": 247,
+      "bytes": 6777,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 247,
+      "bytes": 6777,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}
