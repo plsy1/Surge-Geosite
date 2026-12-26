@@ -1,0 +1,61 @@
+{
+  "name": "CATEGORY-ECOMMERCE",
+  "source": {
+    "domain": 18,
+    "full": 1,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 35,
+    "affiliations": 0,
+    "attributes": 0
+  },
+  "resolved": {
+    "rules": 1331,
+    "domain": 1293,
+    "full": 38,
+    "keyword": 0,
+    "regexp": 0
+  },
+  "filters": {
+    "attrs": {
+      "ads": 45,
+      "cn": 80,
+      "telemetry": 7
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 1331,
+      "bytes": 37173,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "balanced": {
+      "rules": 1331,
+      "bytes": 37173,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 1331,
+      "bytes": 37173,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

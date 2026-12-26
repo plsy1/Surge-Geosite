@@ -1,0 +1,71 @@
+{
+  "name": "CATEGORY-DEV",
+  "source": {
+    "domain": 127,
+    "full": 0,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 67,
+    "affiliations": 0,
+    "attributes": 0
+  },
+  "resolved": {
+    "rules": 736,
+    "domain": 643,
+    "full": 92,
+    "keyword": 0,
+    "regexp": 1
+  },
+  "filters": {
+    "attrs": {
+      "ads": 8,
+      "telemetry": 14,
+      "cn": 25
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 735,
+      "bytes": 21961,
+      "regex": {
+        "total": 1,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 1
+      },
+      "unsupported": [
+        {
+          "pattern": ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$",
+          "source": {
+            "list": "CATEGORY-CONTAINER",
+            "line": 12
+          },
+          "reason": "Pattern is not losslessly representable in Surge domain rules.",
+          "mode": "strict"
+        }
+      ]
+    },
+    "balanced": {
+      "rules": 736,
+      "bytes": 22003,
+      "regex": {
+        "total": 1,
+        "lossless": 0,
+        "widened": 1,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 736,
+      "bytes": 22003,
+      "regex": {
+        "total": 1,
+        "lossless": 0,
+        "widened": 1,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

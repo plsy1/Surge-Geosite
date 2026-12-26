@@ -1,0 +1,62 @@
+{
+  "name": "CATEGORY-TELEMETRY",
+  "source": {
+    "domain": 2,
+    "full": 0,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 65,
+    "affiliations": 0,
+    "attributes": 65
+  },
+  "resolved": {
+    "rules": 241,
+    "domain": 175,
+    "full": 66,
+    "keyword": 0,
+    "regexp": 0
+  },
+  "filters": {
+    "attrs": {
+      "ads": 198,
+      "telemetry": 239,
+      "cn": 4,
+      "!cn": 1
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 241,
+      "bytes": 8084,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "balanced": {
+      "rules": 241,
+      "bytes": 8084,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 241,
+      "bytes": 8084,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

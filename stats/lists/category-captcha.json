@@ -1,0 +1,59 @@
+{
+  "name": "CATEGORY-CAPTCHA",
+  "source": {
+    "domain": 42,
+    "full": 4,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 3,
+    "affiliations": 0,
+    "attributes": 3
+  },
+  "resolved": {
+    "rules": 55,
+    "domain": 50,
+    "full": 5,
+    "keyword": 0,
+    "regexp": 0
+  },
+  "filters": {
+    "attrs": {
+      "cn": 3
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 55,
+      "bytes": 1681,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "balanced": {
+      "rules": 55,
+      "bytes": 1681,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 55,
+      "bytes": 1681,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

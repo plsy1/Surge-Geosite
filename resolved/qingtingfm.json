@@ -1,0 +1,113 @@
+[
+  {
+    "type": "domain",
+    "value": "ad-cdn.qingting.fm",
+    "attrs": [
+      "ads"
+    ],
+    "affiliations": [],
+    "plain": "domain:ad-cdn.qingting.fm:@ads",
+    "source": {
+      "list": "QINGTINGFM",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ad-cdn.qtfm.cn",
+    "attrs": [
+      "ads"
+    ],
+    "affiliations": [],
+    "plain": "domain:ad-cdn.qtfm.cn:@ads",
+    "source": {
+      "list": "QINGTINGFM",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ad.qingting.fm",
+    "attrs": [
+      "ads"
+    ],
+    "affiliations": [],
+    "plain": "domain:ad.qingting.fm:@ads",
+    "source": {
+      "list": "QINGTINGFM",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ad.qtfm.cn",
+    "attrs": [
+      "ads"
+    ],
+    "affiliations": [],
+    "plain": "domain:ad.qtfm.cn:@ads",
+    "source": {
+      "list": "QINGTINGFM",
+      "line": 9
+    }
+  },
+  {
+    "type": "domain",
+    "value": "adlaunch.qingting.fm",
+    "attrs": [
+      "ads"
+    ],
+    "affiliations": [],
+    "plain": "domain:adlaunch.qingting.fm:@ads",
+    "source": {
+      "list": "QINGTINGFM",
+      "line": 10
+    }
+  },
+  {
+    "type": "domain",
+    "value": "adlaunch.qtfm.cn",
+    "attrs": [
+      "ads"
+    ],
+    "affiliations": [],
+    "plain": "domain:adlaunch.qtfm.cn:@ads",
+    "source": {
+      "list": "QINGTINGFM",
+      "line": 11
+    }
+  },
+  {
+    "type": "domain",
+    "value": "qingting.fm",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:qingting.fm",
+    "source": {
+      "list": "QINGTINGFM",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "qingtingfm.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:qingtingfm.com",
+    "source": {
+      "list": "QINGTINGFM",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "qtfm.cn",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:qtfm.cn",
+    "source": {
+      "list": "QINGTINGFM",
+      "line": 3
+    }
+  }
+]

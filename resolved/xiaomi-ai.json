@@ -1,0 +1,57 @@
+[
+  {
+    "type": "domain",
+    "value": "miaibox.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:miaibox.com",
+    "source": {
+      "list": "XIAOMI-AI",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "mimo.mi.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:mimo.mi.com",
+    "source": {
+      "list": "XIAOMI-AI",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "mimo.xiaomi.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:mimo.xiaomi.com",
+    "source": {
+      "list": "XIAOMI-AI",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "xiaoaiassist.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:xiaoaiassist.com",
+    "source": {
+      "list": "XIAOMI-AI",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "xiaomimimo.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:xiaomimimo.com",
+    "source": {
+      "list": "XIAOMI-AI",
+      "line": 5
+    }
+  }
+]

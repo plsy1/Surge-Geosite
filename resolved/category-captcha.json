@@ -1,0 +1,613 @@
+[
+  {
+    "type": "domain",
+    "value": "altcha.org",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:altcha.org",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 65
+    }
+  },
+  {
+    "type": "domain",
+    "value": "arkoselabs.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:arkoselabs.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 14
+    }
+  },
+  {
+    "type": "domain",
+    "value": "awswaf.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:awswaf.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 66
+    }
+  },
+  {
+    "type": "domain",
+    "value": "botstop.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:botstop.com",
+    "source": {
+      "list": "HCAPTCHA",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "captcha-delivery.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:captcha-delivery.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 67
+    }
+  },
+  {
+    "type": "domain",
+    "value": "captcha-open-southeast.aliyuncs.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:captcha-open-southeast.aliyuncs.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 10
+    }
+  },
+  {
+    "type": "domain",
+    "value": "captcha-open.aliyuncs.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:captcha-open.aliyuncs.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 11
+    }
+  },
+  {
+    "type": "domain",
+    "value": "captcha.at",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:captcha.at",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 18
+    }
+  },
+  {
+    "type": "domain",
+    "value": "captcha.eu",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:captcha.eu",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 19
+    }
+  },
+  {
+    "type": "domain",
+    "value": "captcha.gtimg.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:captcha.gtimg.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 55
+    }
+  },
+  {
+    "type": "domain",
+    "value": "captcha.luosimao.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:captcha.luosimao.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 68
+    }
+  },
+  {
+    "type": "domain",
+    "value": "captcha.qcloud.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:captcha.qcloud.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 56
+    }
+  },
+  {
+    "type": "domain",
+    "value": "captcha.qq.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:captcha.qq.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 57
+    }
+  },
+  {
+    "type": "domain",
+    "value": "captcha.yunpian.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:captcha.yunpian.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 69
+    }
+  },
+  {
+    "type": "domain",
+    "value": "captchafox.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:captchafox.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 70
+    }
+  },
+  {
+    "type": "domain",
+    "value": "captchas.net",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:captchas.net",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 71
+    }
+  },
+  {
+    "type": "domain",
+    "value": "capy.me",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:capy.me",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 72
+    }
+  },
+  {
+    "type": "domain",
+    "value": "challenges.cloudflare-cn.com",
+    "attrs": [
+      "cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:challenges.cloudflare-cn.com:@cn",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 22
+    }
+  },
+  {
+    "type": "domain",
+    "value": "challenges.cloudflare.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:challenges.cloudflare.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 23
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cybersiara.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:cybersiara.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 26
+    }
+  },
+  {
+    "type": "domain",
+    "value": "dingxiang-inc.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:dingxiang-inc.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 73
+    }
+  },
+  {
+    "type": "domain",
+    "value": "dun.163.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:dun.163.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 45
+    }
+  },
+  {
+    "type": "domain",
+    "value": "dun.163yun.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:dun.163yun.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 46
+    }
+  },
+  {
+    "type": "domain",
+    "value": "eu-captcha.eu",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:eu-captcha.eu",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 74
+    }
+  },
+  {
+    "type": "domain",
+    "value": "fengkongcloud.cn",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:fengkongcloud.cn",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 51
+    }
+  },
+  {
+    "type": "domain",
+    "value": "fengkongcloud.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:fengkongcloud.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 52
+    }
+  },
+  {
+    "type": "domain",
+    "value": "frcapi.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:frcapi.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 30
+    }
+  },
+  {
+    "type": "domain",
+    "value": "friendlycaptcha.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:friendlycaptcha.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 31
+    }
+  },
+  {
+    "type": "domain",
+    "value": "friendlycaptcha.eu",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:friendlycaptcha.eu",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 32
+    }
+  },
+  {
+    "type": "domain",
+    "value": "funcaptcha.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:funcaptcha.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 15
+    }
+  },
+  {
+    "type": "domain",
+    "value": "geetest.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:geetest.com",
+    "source": {
+      "list": "GEETEST",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "geevisit.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:geevisit.com",
+    "source": {
+      "list": "GEETEST",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "gsensebot.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:gsensebot.com",
+    "source": {
+      "list": "GEETEST",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "hcaptcha.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:hcaptcha.com",
+    "source": {
+      "list": "HCAPTCHA",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "hcaptchastatus.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:hcaptchastatus.com",
+    "source": {
+      "list": "HCAPTCHA",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "leminnow.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:leminnow.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 75
+    }
+  },
+  {
+    "type": "domain",
+    "value": "mtcaptcha.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:mtcaptcha.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 76
+    }
+  },
+  {
+    "type": "domain",
+    "value": "mycybersiara.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:mycybersiara.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 27
+    }
+  },
+  {
+    "type": "domain",
+    "value": "nucaptcha.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:nucaptcha.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 77
+    }
+  },
+  {
+    "type": "domain",
+    "value": "privatecaptcha.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:privatecaptcha.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 78
+    }
+  },
+  {
+    "type": "domain",
+    "value": "prosopo.io",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:prosopo.io",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 79
+    }
+  },
+  {
+    "type": "domain",
+    "value": "recaptcha-cn.net",
+    "attrs": [
+      "cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:recaptcha-cn.net:@cn",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 35
+    }
+  },
+  {
+    "type": "domain",
+    "value": "recaptcha.google.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:recaptcha.google.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 36
+    }
+  },
+  {
+    "type": "domain",
+    "value": "recaptcha.net",
+    "attrs": [
+      "cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:recaptcha.net:@cn",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 37
+    }
+  },
+  {
+    "type": "domain",
+    "value": "recaptchaenterprise.googleapis.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:recaptchaenterprise.googleapis.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 38
+    }
+  },
+  {
+    "type": "domain",
+    "value": "trustcaptcha.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:trustcaptcha.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 61
+    }
+  },
+  {
+    "type": "domain",
+    "value": "trustcomponent.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:trustcomponent.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 62
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tycaptcha.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:tycaptcha.com",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 58
+    }
+  },
+  {
+    "type": "domain",
+    "value": "vaptcha.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:vaptcha.com",
+    "source": {
+      "list": "VAPTCHA",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "vaptcha.net",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:vaptcha.net",
+    "source": {
+      "list": "VAPTCHA",
+      "line": 2
+    }
+  },
+  {
+    "type": "full",
+    "value": "captcha.px-cdn.net",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:captcha.px-cdn.net",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 41
+    }
+  },
+  {
+    "type": "full",
+    "value": "captcha.px-cloud.net",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:captcha.px-cloud.net",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 42
+    }
+  },
+  {
+    "type": "full",
+    "value": "cstaticdun.126.net",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:cstaticdun.126.net",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 47
+    }
+  },
+  {
+    "type": "full",
+    "value": "geetest.datasink.sensorsdata.cn",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:geetest.datasink.sensorsdata.cn",
+    "source": {
+      "list": "GEETEST",
+      "line": 5
+    }
+  },
+  {
+    "type": "full",
+    "value": "necaptcha.nosdn.127.net",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:necaptcha.nosdn.127.net",
+    "source": {
+      "list": "CATEGORY-CAPTCHA",
+      "line": 48
+    }
+  }
+]

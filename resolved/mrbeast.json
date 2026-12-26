@@ -1,0 +1,90 @@
+[
+  {
+    "type": "domain",
+    "value": "beastgames.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:beastgames.com",
+    "source": {
+      "list": "MRBEAST",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "beastphilanthropy.org",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:beastphilanthropy.org",
+    "source": {
+      "list": "MRBEAST",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "feastables.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:feastables.com",
+    "source": {
+      "list": "MRBEAST",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "lunchly.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:lunchly.com",
+    "source": {
+      "list": "MRBEAST",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "mrbeast.store",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:mrbeast.store",
+    "source": {
+      "list": "MRBEAST",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "mrbeastburger.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:mrbeastburger.com",
+    "source": {
+      "list": "MRBEAST",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "mrbeastjobs.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:mrbeastjobs.com",
+    "source": {
+      "list": "MRBEAST",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "themostdangerousgames.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:themostdangerousgames.com",
+    "source": {
+      "list": "MRBEAST",
+      "line": 9
+    }
+  }
+]
