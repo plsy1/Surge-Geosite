@@ -1,0 +1,61 @@
+{
+  "name": "CATEGORY-SOCIAL-MEDIA-!CN",
+  "source": {
+    "domain": 9,
+    "full": 0,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 10,
+    "affiliations": 0,
+    "attributes": 0
+  },
+  "resolved": {
+    "rules": 629,
+    "domain": 614,
+    "full": 15,
+    "keyword": 0,
+    "regexp": 0
+  },
+  "filters": {
+    "attrs": {
+      "ads": 23,
+      "cn": 2,
+      "telemetry": 2
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 629,
+      "bytes": 18510,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "balanced": {
+      "rules": 629,
+      "bytes": 18510,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 629,
+      "bytes": 18510,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

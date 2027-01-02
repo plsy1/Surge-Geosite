@@ -1,0 +1,127 @@
+[
+  {
+    "type": "domain",
+    "value": "roborock.cn",
+    "attrs": [
+      "cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:roborock.cn:@cn",
+    "source": {
+      "list": "ROBOROCK",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "roborock.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:roborock.com",
+    "source": {
+      "list": "ROBOROCK",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "roborock.com.ru",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:roborock.com.ru",
+    "source": {
+      "list": "ROBOROCK",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "roborock.com.tw",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:roborock.com.tw",
+    "source": {
+      "list": "ROBOROCK",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "roborock.com.ua",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:roborock.com.ua",
+    "source": {
+      "list": "ROBOROCK",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "roborock.jp",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:roborock.jp",
+    "source": {
+      "list": "ROBOROCK",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "roborock.sg",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:roborock.sg",
+    "source": {
+      "list": "ROBOROCK",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "roborock.tw",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:roborock.tw",
+    "source": {
+      "list": "ROBOROCK",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "rockrobo.cn",
+    "attrs": [
+      "cn"
+    ],
+    "affiliations": [],
+    "plain": "domain:rockrobo.cn:@cn",
+    "source": {
+      "list": "ROBOROCK",
+      "line": 10
+    }
+  },
+  {
+    "type": "domain",
+    "value": "rockrobo.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:rockrobo.com",
+    "source": {
+      "list": "ROBOROCK",
+      "line": 9
+    }
+  },
+  {
+    "type": "domain",
+    "value": "rockrobo.net",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:rockrobo.net",
+    "source": {
+      "list": "ROBOROCK",
+      "line": 11
+    }
+  }
+]

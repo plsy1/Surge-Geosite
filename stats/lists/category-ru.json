@@ -1,0 +1,61 @@
+{
+  "name": "CATEGORY-RU",
+  "source": {
+    "domain": 86,
+    "full": 0,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 53,
+    "affiliations": 0,
+    "attributes": 7
+  },
+  "resolved": {
+    "rules": 1184,
+    "domain": 961,
+    "full": 223,
+    "keyword": 0,
+    "regexp": 0
+  },
+  "filters": {
+    "attrs": {
+      "ads": 189,
+      "telemetry": 52,
+      "cn": 98
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 1184,
+      "bytes": 32168,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "balanced": {
+      "rules": 1184,
+      "bytes": 32168,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 1184,
+      "bytes": 32168,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

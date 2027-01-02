@@ -1,0 +1,62 @@
+{
+  "name": "ALIBABA",
+  "source": {
+    "domain": 221,
+    "full": 0,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 13,
+    "affiliations": 0,
+    "attributes": 52
+  },
+  "resolved": {
+    "rules": 470,
+    "domain": 466,
+    "full": 4,
+    "keyword": 0,
+    "regexp": 0
+  },
+  "filters": {
+    "attrs": {
+      "ads": 87,
+      "telemetry": 47,
+      "!cn": 39,
+      "cn": 4
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 470,
+      "bytes": 13719,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "balanced": {
+      "rules": 470,
+      "bytes": 13719,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 470,
+      "bytes": 13719,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "type": "domain",
+    "value": "cnfin.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:cnfin.com",
+    "source": {
+      "list": "XINHUA",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "mcndata.cn",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:mcndata.cn",
+    "source": {
+      "list": "XINHUA",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "news.cn",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:news.cn",
+    "source": {
+      "list": "XINHUA",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "newscdn.cn",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:newscdn.cn",
+    "source": {
+      "list": "XINHUA",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "newsimg.cn",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:newsimg.cn",
+    "source": {
+      "list": "XINHUA",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "shuwen.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:shuwen.com",
+    "source": {
+      "list": "XINHUA",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "xinhuanet.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:xinhuanet.com",
+    "source": {
+      "list": "XINHUA",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "xinhuaxmt.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:xinhuaxmt.com",
+    "source": {
+      "list": "XINHUA",
+      "line": 9
+    }
+  },
+  {
+    "type": "domain",
+    "value": "xinhuazhiyun.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:xinhuazhiyun.com",
+    "source": {
+      "list": "XINHUA",
+      "line": 10
+    }
+  }
+]

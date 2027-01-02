@@ -1,0 +1,79 @@
+[
+  {
+    "type": "domain",
+    "value": "infzm.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:infzm.com",
+    "source": {
+      "list": "NFNEWS",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "nfncb.cn",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:nfncb.cn",
+    "source": {
+      "list": "NFNEWS",
+      "line": 10
+    }
+  },
+  {
+    "type": "domain",
+    "value": "nfnews.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:nfnews.com",
+    "source": {
+      "list": "NFNEWS",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "nfpeople.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:nfpeople.com",
+    "source": {
+      "list": "NFNEWS",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "nfzmy.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:nfzmy.com",
+    "source": {
+      "list": "NFNEWS",
+      "line": 13
+    }
+  },
+  {
+    "type": "domain",
+    "value": "oeeee.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:oeeee.com",
+    "source": {
+      "list": "NFNEWS",
+      "line": 16
+    }
+  },
+  {
+    "type": "domain",
+    "value": "southcn.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:southcn.com",
+    "source": {
+      "list": "NFNEWS",
+      "line": 3
+    }
+  }
+]

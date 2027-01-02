@@ -1,0 +1,26 @@
+[
+  {
+    "type": "domain",
+    "value": "mediascope.net",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:mediascope.net",
+    "source": {
+      "list": "MEDIASCOPE-RU",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "tns-counter.ru",
+    "attrs": [
+      "telemetry"
+    ],
+    "affiliations": [],
+    "plain": "domain:tns-counter.ru:@telemetry",
+    "source": {
+      "list": "MEDIASCOPE-RU",
+      "line": 2
+    }
+  }
+]

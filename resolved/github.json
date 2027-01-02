@@ -1,0 +1,505 @@
+[
+  {
+    "type": "domain",
+    "value": "atom.io",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:atom.io",
+    "source": {
+      "list": "GITHUB",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "cafe.github.com",
+    "attrs": [
+      "telemetry"
+    ],
+    "affiliations": [],
+    "plain": "domain:cafe.github.com:@telemetry",
+    "source": {
+      "list": "GITHUB",
+      "line": 46
+    }
+  },
+  {
+    "type": "domain",
+    "value": "collector.github.com",
+    "attrs": [
+      "telemetry"
+    ],
+    "affiliations": [],
+    "plain": "domain:collector.github.com:@telemetry",
+    "source": {
+      "list": "GITHUB",
+      "line": 47
+    }
+  },
+  {
+    "type": "domain",
+    "value": "dependabot.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:dependabot.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "gh.io",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:gh.io",
+    "source": {
+      "list": "GITHUB",
+      "line": 6
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ghcr.io",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:ghcr.io",
+    "source": {
+      "list": "GITHUB",
+      "line": 7
+    }
+  },
+  {
+    "type": "domain",
+    "value": "ghe.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:ghe.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 8
+    }
+  },
+  {
+    "type": "domain",
+    "value": "git.io",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:git.io",
+    "source": {
+      "list": "GITHUB",
+      "line": 9
+    }
+  },
+  {
+    "type": "domain",
+    "value": "github.ai",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:github.ai",
+    "source": {
+      "list": "GITHUB",
+      "line": 10
+    }
+  },
+  {
+    "type": "domain",
+    "value": "github.blog",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:github.blog",
+    "source": {
+      "list": "GITHUB",
+      "line": 11
+    }
+  },
+  {
+    "type": "domain",
+    "value": "github.career",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:github.career",
+    "source": {
+      "list": "GITHUB",
+      "line": 12
+    }
+  },
+  {
+    "type": "domain",
+    "value": "github.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:github.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 13
+    }
+  },
+  {
+    "type": "domain",
+    "value": "github.community",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:github.community",
+    "source": {
+      "list": "GITHUB",
+      "line": 14
+    }
+  },
+  {
+    "type": "domain",
+    "value": "github.dev",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:github.dev",
+    "source": {
+      "list": "GITHUB",
+      "line": 15
+    }
+  },
+  {
+    "type": "domain",
+    "value": "github.io",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:github.io",
+    "source": {
+      "list": "GITHUB",
+      "line": 16
+    }
+  },
+  {
+    "type": "domain",
+    "value": "githubapp.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:githubapp.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 17
+    }
+  },
+  {
+    "type": "domain",
+    "value": "githubassets.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:githubassets.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 18
+    }
+  },
+  {
+    "type": "domain",
+    "value": "githubcopilot.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:githubcopilot.com",
+    "source": {
+      "list": "GITHUB-COPILOT",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "githubhackathon.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:githubhackathon.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 19
+    }
+  },
+  {
+    "type": "domain",
+    "value": "githubnext.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:githubnext.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 20
+    }
+  },
+  {
+    "type": "domain",
+    "value": "githubpreview.dev",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:githubpreview.dev",
+    "source": {
+      "list": "GITHUB",
+      "line": 21
+    }
+  },
+  {
+    "type": "domain",
+    "value": "githubstatus.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:githubstatus.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 22
+    }
+  },
+  {
+    "type": "domain",
+    "value": "githubsupport.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:githubsupport.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 23
+    }
+  },
+  {
+    "type": "domain",
+    "value": "githubuniverse.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:githubuniverse.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 24
+    }
+  },
+  {
+    "type": "domain",
+    "value": "githubusercontent.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:githubusercontent.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 25
+    }
+  },
+  {
+    "type": "domain",
+    "value": "myoctocat.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:myoctocat.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 26
+    }
+  },
+  {
+    "type": "domain",
+    "value": "npm.community",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:npm.community",
+    "source": {
+      "list": "NPMJS",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "npmjs.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:npmjs.com",
+    "source": {
+      "list": "NPMJS",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "npmjs.org",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:npmjs.org",
+    "source": {
+      "list": "NPMJS",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "octocaptcha.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:octocaptcha.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 27
+    }
+  },
+  {
+    "type": "domain",
+    "value": "opensource.guide",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:opensource.guide",
+    "source": {
+      "list": "GITHUB",
+      "line": 28
+    }
+  },
+  {
+    "type": "domain",
+    "value": "repo.new",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:repo.new",
+    "source": {
+      "list": "GITHUB",
+      "line": 29
+    }
+  },
+  {
+    "type": "domain",
+    "value": "thegithubshop.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:thegithubshop.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 30
+    }
+  },
+  {
+    "type": "full",
+    "value": "copilot-telemetry-service.githubusercontent.com",
+    "attrs": [
+      "telemetry"
+    ],
+    "affiliations": [],
+    "plain": "full:copilot-telemetry-service.githubusercontent.com:@telemetry",
+    "source": {
+      "list": "GITHUB-COPILOT",
+      "line": 11
+    }
+  },
+  {
+    "type": "full",
+    "value": "copilot-telemetry.githubusercontent.com",
+    "attrs": [
+      "telemetry"
+    ],
+    "affiliations": [],
+    "plain": "full:copilot-telemetry.githubusercontent.com:@telemetry",
+    "source": {
+      "list": "GITHUB-COPILOT",
+      "line": 12
+    }
+  },
+  {
+    "type": "full",
+    "value": "copilotprodattachments.blob.core.windows.net",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:copilotprodattachments.blob.core.windows.net",
+    "source": {
+      "list": "GITHUB-COPILOT",
+      "line": 8
+    }
+  },
+  {
+    "type": "full",
+    "value": "github-api.arkoselabs.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:github-api.arkoselabs.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 32
+    }
+  },
+  {
+    "type": "full",
+    "value": "github-cloud.s3.amazonaws.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:github-cloud.s3.amazonaws.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 35
+    }
+  },
+  {
+    "type": "full",
+    "value": "github-production-release-asset-2e65be.s3.amazonaws.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:github-production-release-asset-2e65be.s3.amazonaws.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 36
+    }
+  },
+  {
+    "type": "full",
+    "value": "github-production-repository-file-5c1aeb.s3.amazonaws.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:github-production-repository-file-5c1aeb.s3.amazonaws.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 37
+    }
+  },
+  {
+    "type": "full",
+    "value": "github-production-repository-image-32fea6.s3.amazonaws.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:github-production-repository-image-32fea6.s3.amazonaws.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 38
+    }
+  },
+  {
+    "type": "full",
+    "value": "github-production-upload-manifest-file-7fdce7.s3.amazonaws.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:github-production-upload-manifest-file-7fdce7.s3.amazonaws.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 39
+    }
+  },
+  {
+    "type": "full",
+    "value": "github-production-user-asset-6210df.s3.amazonaws.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:github-production-user-asset-6210df.s3.amazonaws.com",
+    "source": {
+      "list": "GITHUB",
+      "line": 40
+    }
+  },
+  {
+    "type": "full",
+    "value": "production-copilot-host-westus.webpubsub.azure.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "full:production-copilot-host-westus.webpubsub.azure.com",
+    "source": {
+      "list": "GITHUB-COPILOT",
+      "line": 5
+    }
+  },
+  {
+    "type": "regexp",
+    "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "regexp:^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
+    "source": {
+      "list": "GITHUB",
+      "line": 43
+    }
+  }
+]

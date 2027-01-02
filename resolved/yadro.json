@@ -1,0 +1,24 @@
+[
+  {
+    "type": "domain",
+    "value": "yadro.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:yadro.com",
+    "source": {
+      "list": "YADRO",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "yadrocom.ru",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:yadrocom.ru",
+    "source": {
+      "list": "YADRO",
+      "line": 2
+    }
+  }
+]

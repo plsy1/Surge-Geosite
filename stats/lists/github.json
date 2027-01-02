@@ -1,0 +1,69 @@
+{
+  "name": "GITHUB",
+  "source": {
+    "domain": 29,
+    "full": 7,
+    "keyword": 0,
+    "regexp": 1,
+    "include": 2,
+    "affiliations": 0,
+    "attributes": 2
+  },
+  "resolved": {
+    "rules": 45,
+    "domain": 33,
+    "full": 11,
+    "keyword": 0,
+    "regexp": 1
+  },
+  "filters": {
+    "attrs": {
+      "telemetry": 4
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 44,
+      "bytes": 1527,
+      "regex": {
+        "total": 1,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 1
+      },
+      "unsupported": [
+        {
+          "pattern": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
+          "source": {
+            "list": "GITHUB",
+            "line": 43
+          },
+          "reason": "Pattern is not losslessly representable in Surge domain rules.",
+          "mode": "strict"
+        }
+      ]
+    },
+    "balanced": {
+      "rules": 45,
+      "bytes": 1586,
+      "regex": {
+        "total": 1,
+        "lossless": 0,
+        "widened": 1,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 45,
+      "bytes": 1586,
+      "regex": {
+        "total": 1,
+        "lossless": 0,
+        "widened": 1,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

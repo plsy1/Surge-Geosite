@@ -1,0 +1,24 @@
+[
+  {
+    "type": "domain",
+    "value": "suno.ai",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:suno.ai",
+    "source": {
+      "list": "SUNO",
+      "line": 1
+    }
+  },
+  {
+    "type": "domain",
+    "value": "suno.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:suno.com",
+    "source": {
+      "list": "SUNO",
+      "line": 2
+    }
+  }
+]

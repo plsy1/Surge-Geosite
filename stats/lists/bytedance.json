@@ -1,0 +1,61 @@
+{
+  "name": "BYTEDANCE",
+  "source": {
+    "domain": 368,
+    "full": 1,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 10,
+    "affiliations": 0,
+    "attributes": 41
+  },
+  "resolved": {
+    "rules": 897,
+    "domain": 875,
+    "full": 22,
+    "keyword": 0,
+    "regexp": 0
+  },
+  "filters": {
+    "attrs": {
+      "ads": 46,
+      "!cn": 61,
+      "telemetry": 14
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 897,
+      "bytes": 25916,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "balanced": {
+      "rules": 897,
+      "bytes": 25916,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 897,
+      "bytes": 25916,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

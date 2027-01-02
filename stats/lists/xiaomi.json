@@ -1,0 +1,61 @@
+{
+  "name": "XIAOMI",
+  "source": {
+    "domain": 71,
+    "full": 0,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 2,
+    "affiliations": 0,
+    "attributes": 32
+  },
+  "resolved": {
+    "rules": 75,
+    "domain": 75,
+    "full": 0,
+    "keyword": 0,
+    "regexp": 0
+  },
+  "filters": {
+    "attrs": {
+      "ads": 21,
+      "!cn": 3,
+      "telemetry": 8
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 75,
+      "bytes": 2174,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "balanced": {
+      "rules": 75,
+      "bytes": 2174,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 75,
+      "bytes": 2174,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}

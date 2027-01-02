@@ -1,0 +1,79 @@
+[
+  {
+    "type": "domain",
+    "value": "coocaa.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:coocaa.com",
+    "source": {
+      "list": "SKYWORTH",
+      "line": 9
+    }
+  },
+  {
+    "type": "domain",
+    "value": "coocaatv.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:coocaatv.com",
+    "source": {
+      "list": "SKYWORTH",
+      "line": 10
+    }
+  },
+  {
+    "type": "domain",
+    "value": "skyworth.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:skyworth.com",
+    "source": {
+      "list": "SKYWORTH",
+      "line": 2
+    }
+  },
+  {
+    "type": "domain",
+    "value": "skyworthbox.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:skyworthbox.com",
+    "source": {
+      "list": "SKYWORTH",
+      "line": 3
+    }
+  },
+  {
+    "type": "domain",
+    "value": "skyworthdigital.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:skyworthdigital.com",
+    "source": {
+      "list": "SKYWORTH",
+      "line": 4
+    }
+  },
+  {
+    "type": "domain",
+    "value": "skyworthiot.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:skyworthiot.com",
+    "source": {
+      "list": "SKYWORTH",
+      "line": 5
+    }
+  },
+  {
+    "type": "domain",
+    "value": "xiaopaitech.com",
+    "attrs": [],
+    "affiliations": [],
+    "plain": "domain:xiaopaitech.com",
+    "source": {
+      "list": "SKYWORTH",
+      "line": 6
+    }
+  }
+]

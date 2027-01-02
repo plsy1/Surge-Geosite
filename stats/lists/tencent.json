@@ -1,0 +1,61 @@
+{
+  "name": "TENCENT",
+  "source": {
+    "domain": 145,
+    "full": 1,
+    "keyword": 0,
+    "regexp": 0,
+    "include": 6,
+    "affiliations": 0,
+    "attributes": 71
+  },
+  "resolved": {
+    "rules": 697,
+    "domain": 696,
+    "full": 1,
+    "keyword": 0,
+    "regexp": 0
+  },
+  "filters": {
+    "attrs": {
+      "ads": 73,
+      "!cn": 73,
+      "telemetry": 18
+    }
+  },
+  "modes": {
+    "strict": {
+      "rules": 697,
+      "bytes": 20018,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "balanced": {
+      "rules": 697,
+      "bytes": 20018,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    },
+    "full": {
+      "rules": 697,
+      "bytes": 20018,
+      "regex": {
+        "total": 0,
+        "lossless": 0,
+        "widened": 0,
+        "unsupported": 0
+      },
+      "unsupported": []
+    }
+  }
+}
